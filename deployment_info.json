@@ -1,0 +1,24 @@
+{
+  "sla_proof": {
+    "title": "SLAProof — Dispute-Aware Service Credits on GenLayer",
+    "description": "A GenLayer Intelligent Contract that adjudicates outage evidence and appeals, subtracts scheduled maintenance, and calculates service credits under a billing-period cap.",
+    "file": "contracts/sla_proof.py",
+    "chain_id": 61999,
+    "address": "0x694F6aE26A15C52D918568b2F8b6eAbec095D37B",
+    "receipt": "0x0810a4d70a352cfb774e63b711e0b4deffd00ba739ae1b86f9be03e819d41ba0",
+    "constructor_args": [],
+    "explorer": "https://explorer-studio.genlayer.com/address/0x694F6aE26A15C52D918568b2F8b6eAbec095D37B",
+    "receipt_url": "https://explorer-studio.genlayer.com/tx/0x0810a4d70a352cfb774e63b711e0b4deffd00ba739ae1b86f9be03e819d41ba0",
+    "deployment_method": "GenLayer JS SDK against the hosted StudioNet RPC, full consensus",
+    "status": "FINALIZED",
+    "execution": "SUCCESS",
+    "consensus": "MAJORITY_AGREE",
+    "source_sha256": "6528b8ab0734aeb01701cc31aad2629e3eef53f6e8f8924b58f09f2b98c13d86",
+    "source_bytes": 19636,
+    "method_count": 15,
+    "initial_counts": {
+      "incidents": 0,
+      "services": 0
+    }
+  }
+}

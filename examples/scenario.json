@@ -1,0 +1,23 @@
+{
+  "policy": {
+    "title": "Managed storage demo",
+    "unit": "service-credit",
+    "accept_seconds": 300,
+    "period_seconds": 600,
+    "filing_seconds": 300,
+    "notice_seconds": 60,
+    "response_seconds": 180,
+    "review_seconds": 300,
+    "challenge_seconds": 60,
+    "grace_seconds": 0,
+    "credit_per_minute": 120,
+    "period_cap": 13,
+    "maintenance_cap_seconds": 120
+  },
+  "incident_evidence": [
+    "Incident report: the provider's storage cluster failed and directly caused the complete service outage during the reported interval."
+  ],
+  "provider_response": [
+    "The provider acknowledges receipt of the incident report."
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "address": "0x694F6aE26A15C52D918568b2F8b6eAbec095D37B",
+  "status": "PASS",
+  "transactions": [
+    {
+      "method": "offer_service",
+      "hash": "0xfd38f646200523fe25ff189d265f97570ff8048e347e2c90221ba8964c4b7eb3",
+      "status": "ACCEPTED"
+    },
+    {
+      "method": "accept_service",
+      "hash": "0xd9a40a632c83a7b26757a252d0788f7b4ee909390cc7bca82130919fb4417875",
+      "status": "ACCEPTED"
+    },
+    {
+      "method": "file_incident",
+      "hash": "0x8940608fd570462f2cc44c93329476bcaa128106007aadfb5d2f1f78e52f55a0",
+      "status": "ACCEPTED"
+    },
+    {
+      "method": "respond",
+      "hash": "0x2eeb8cbb52859d3a4581f0592cc992c5a86cd55e1039cd2f09f16c4a73aca559",
+      "status": "ACCEPTED"
+    },
+    {
+      "method": "assess",
+      "hash": "0x0fc59e6ad30dcd6f8e9d357bbdb525e469aea1a4ddb9d8e260deb437752bf9d1",
+      "status": "UNDETERMINED"
+    },
+    {
+      "method": "assess",
+      "hash": "0xaf8909150d4caf1335e98b56636e716a59701a00cda8508b42a875650c61d201",
+      "status": "ACCEPTED"
+    },
+    {
+      "method": "finalize",
+      "hash": "0xe6da145f8e11b037c641423ca6673c0bb5ae2911be9986f85c2c8660a19b37aa",
+      "status": "FINALIZED"
+    }
+  ],
+  "initial_result": {
+    "status": "FAILED",
+    "error": "0x0fc59e6ad30dcd6f8e9d357bbdb525e469aea1a4ddb9d8e260deb437752bf9d1 UNDETERMINED",
+    "incident_phase_after_attempt": "FILED"
+  },
+  "observed": {
+    "incident_id": 0,
+    "outcome": "CREDITED",
+    "requested_units": 20,
+    "credited_units": 13,
+    "remaining_credit": 0
+  }
+}

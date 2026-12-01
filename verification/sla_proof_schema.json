@@ -1,0 +1,238 @@
+{
+  "ctor": {
+    "params": [],
+    "kwparams": {}
+  },
+  "methods": {
+    "accept_service": {
+      "params": [
+        [
+          "service_id",
+          "int"
+        ],
+        [
+          "policy_hash",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "appeal": {
+      "params": [
+        [
+          "incident_id",
+          "int"
+        ],
+        [
+          "evidence_json",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "assess": {
+      "params": [
+        [
+          "incident_id",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "string",
+      "payable": false
+    },
+    "counts": {
+      "params": [],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "string"
+    },
+    "credit_balance": {
+      "params": [
+        [
+          "service_id",
+          "int"
+        ],
+        [
+          "client",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "string"
+    },
+    "file_incident": {
+      "params": [
+        [
+          "service_id",
+          "int"
+        ],
+        [
+          "reference",
+          "string"
+        ],
+        [
+          "start",
+          "int"
+        ],
+        [
+          "end",
+          "int"
+        ],
+        [
+          "evidence_json",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "int",
+      "payable": false
+    },
+    "finalize": {
+      "params": [
+        [
+          "incident_id",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "int",
+      "payable": false
+    },
+    "get_incident": {
+      "params": [
+        [
+          "incident_id",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "string"
+    },
+    "get_period": {
+      "params": [
+        [
+          "service_id",
+          "int"
+        ],
+        [
+          "period_id",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "string"
+    },
+    "get_service": {
+      "params": [
+        [
+          "service_id",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "string"
+    },
+    "offer_service": {
+      "params": [
+        [
+          "reference",
+          "string"
+        ],
+        [
+          "client",
+          "string"
+        ],
+        [
+          "policy_json",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "int",
+      "payable": false
+    },
+    "reply_appeal": {
+      "params": [
+        [
+          "incident_id",
+          "int"
+        ],
+        [
+          "evidence_json",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "resolve_appeal": {
+      "params": [
+        [
+          "incident_id",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "int",
+      "payable": false
+    },
+    "respond": {
+      "params": [
+        [
+          "incident_id",
+          "int"
+        ],
+        [
+          "evidence_json",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "schedule_maintenance": {
+      "params": [
+        [
+          "service_id",
+          "int"
+        ],
+        [
+          "start",
+          "int"
+        ],
+        [
+          "end",
+          "int"
+        ],
+        [
+          "notice",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "int",
+      "payable": false
+    }
+  }
+}
